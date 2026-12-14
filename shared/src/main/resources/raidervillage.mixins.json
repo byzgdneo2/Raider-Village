@@ -3,6 +3,7 @@
 	"package": "com.raidervillage.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
+		"AbstractIllagerMixin",
 		"RaidMixin",
 		"RaiderMixin",
 		"RaidsMixin",
